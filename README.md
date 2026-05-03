@@ -160,4 +160,5 @@ trekNride-mcp/
 
 ## License
 
-MIT
+This project is source-available for viewing and educational purposes only. All rights reserved.
+See [LICENSE](LICENSE) for details.
